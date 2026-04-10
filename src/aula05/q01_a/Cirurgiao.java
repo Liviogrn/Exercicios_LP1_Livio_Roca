@@ -1,0 +1,16 @@
+package aula05.q01_a;
+
+public class Cirurgiao extends Medico {
+    public Cirurgiao(boolean trabalhaNoHospital) {
+        super(trabalhaNoHospital);
+    }
+
+    @Override
+    public void tratarPaciente() {
+        System.out.println("Cirurgiao tratando paciente");
+    }
+
+    public void fazerIncisao() {
+        System.out.println("Cirurgiao fazendo incisao");
+    }
+}
